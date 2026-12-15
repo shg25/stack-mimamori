@@ -1,0 +1,14 @@
+id: 2026-12-07-xcode-27-3-rc
+title: Xcode 27.3 RC / iOS 27.3 RC
+source: Apple Developer Releases
+url: https://developer.apple.com/news/releases/
+published_at: '2026-12-07'
+collected_at: '2026-12-15'
+category: ios
+tags: [xcode, ios, release-candidate]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: Xcode 27.3 RCとiOS 27.3 RCが公開された。
+why_it_matters: 正式版が近い段階なので、動作確認の対象として意識しておく材料になる。

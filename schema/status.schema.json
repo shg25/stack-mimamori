@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "stack-mimamori status",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "category",
+    "kind",
+    "current",
+    "latest_stable",
+    "deadlines",
+    "eol",
+    "deprecated",
+    "evidence_urls",
+    "last_verified_at",
+    "notes_ja"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "ios",
+        "android",
+        "aws",
+        "ai-agent",
+        "language",
+        "runtime",
+        "other"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "store-requirement",
+        "tool",
+        "sdk",
+        "library",
+        "language",
+        "runtime",
+        "service"
+      ]
+    },
+    "current": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "latest_stable": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "deadlines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "description_ja",
+          "evidence_url"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "description_ja": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "eol": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "deprecated": {
+      "type": "boolean"
+    },
+    "evidence_urls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "minItems": 1
+    },
+    "last_verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "notes_ja": {
+      "type": "string"
+    }
+  }
+}

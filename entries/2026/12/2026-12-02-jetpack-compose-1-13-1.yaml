@@ -1,0 +1,14 @@
+id: 2026-12-02-jetpack-compose-1-13-1
+title: Jetpack Compose 1.13.1
+source: Android Developers
+url: https://developer.android.com/jetpack/androidx/releases/compose
+published_at: '2026-12-02'
+collected_at: '2026-12-15'
+category: android
+tags: [jetpack-compose, stable-release, material3]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: Jetpack Compose 1.13.1が安定版として公開された。Compose Material 2は非推奨で、Material 3への移行が推奨されている。
+why_it_matters: Compose利用プロジェクトの更新判断と、Material 3移行の優先度を考える材料になる。

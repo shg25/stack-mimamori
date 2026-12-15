@@ -1,0 +1,13 @@
+id: app-store
+name: App Store Connect リリース要件
+category: ios
+kind: store-requirement
+current: null
+latest_stable: null
+deadlines: []
+eol: null
+deprecated: false
+evidence_urls:
+  - https://developer.apple.com/news/upcoming-requirements/
+last_verified_at: null
+notes_ja: テンプレート。公式の Upcoming Requirements で現在の必須SDK/Xcodeと期限を確認してから値を入れる。

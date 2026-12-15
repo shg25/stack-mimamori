@@ -1,0 +1,14 @@
+id: 2026-12-15-aws-amplify-cognito-api-gateway
+title: AWS Amplify / Cognito / API Gateway Lambda authorizer
+source: AWS Mobile Blog
+url: https://aws.amazon.com/blogs/mobile/building-an-application-with-aws-amplify-amazon-cognito-and-an-openid-connect-identity-provider/
+published_at: null
+collected_at: '2026-12-15'
+category: aws
+tags: [amplify, cognito, api-gateway, lambda-authorizer, mobile-backend]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: Amplify、Cognito、API GatewayのLambda authorizerを組み合わせる構成の実例。Amplify Gen 3がエージェント型開発向けに再構築されたという注記がある。
+why_it_matters: モバイルのバックエンドをAWSで組むときの認証とAPIの分け方を学ぶ材料になる。

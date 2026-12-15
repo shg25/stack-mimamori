@@ -1,0 +1,13 @@
+id: google-play
+name: Google Play target API 要件
+category: android
+kind: store-requirement
+current: null
+latest_stable: null
+deadlines: []
+eol: null
+deprecated: false
+evidence_urls:
+  - https://developer.android.com/google/play/requirements/target-sdk
+last_verified_at: null
+notes_ja: テンプレート。公式ページで現在の必須target APIと期限を確認してから値を入れる。

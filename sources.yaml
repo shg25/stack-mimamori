@@ -1,0 +1,73 @@
+# 監視する公式情報源。2026-12-15に全URLの実在（HTTP 200）を確認済み。
+sources:
+  - id: apple-developer-releases
+    name: Apple Developer Releases
+    category: ios
+    url: https://developer.apple.com/news/releases/
+  - id: swift-org-blog
+    name: Swift.org Blog
+    category: ios
+    url: https://www.swift.org/blog/
+  - id: android-developers-blog
+    name: Android Developers Blog
+    category: android
+    url: https://developer.android.com/blog
+  - id: jetbrains-kotlin-blog
+    name: JetBrains Kotlin Blog
+    category: android
+    url: https://blog.jetbrains.com/kotlin/
+  - id: aws-whats-new
+    name: AWS What's New
+    category: aws
+    url: https://aws.amazon.com/new/
+    note: Lambda/API Gateway/ECS/RDS/DynamoDB/S3/CloudFront/Cognito/IAM/VPC/CloudWatch/CDK/Bedrockなど関係サービスのみ
+  - id: aws-architecture-blog
+    name: AWS Architecture Blog
+    category: aws
+    url: https://aws.amazon.com/blogs/architecture/
+  - id: aws-security-blog
+    name: AWS Security Blog
+    category: aws
+    url: https://aws.amazon.com/blogs/security/
+  - id: anthropic-news
+    name: Anthropic News
+    category: ai-agent
+    url: https://www.anthropic.com/news
+  - id: claude-code-docs
+    name: Claude Code Docs / Changelog
+    category: ai-agent
+    url: https://code.claude.com/docs/en/changelog
+    note: 使い方・設定が変わるものだけ。細かい修正は除く
+  - id: apple-upcoming-requirements
+    name: Apple Upcoming Requirements
+    category: ios
+    url: https://developer.apple.com/news/upcoming-requirements/
+    note: App Store提出要件と期限の根拠
+  - id: google-play-target-sdk
+    name: Google Play target API requirements
+    category: android
+    url: https://developer.android.com/google/play/requirements/target-sdk
+    note: target API必須化の期限の根拠
+  - id: aws-lambda-runtimes
+    name: AWS Lambda runtimes
+    category: aws
+    url: https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html
+    note: ランタイムのdeprecated段階と日付の根拠
+  - id: nodejs-releases
+    name: Node.js Previous Releases
+    category: language
+    url: https://nodejs.org/en/about/previous-releases
+  - id: python-versions
+    name: Python Versions
+    category: language
+    url: https://devguide.python.org/versions/
+  - id: endoflife-date
+    name: endoflife.date
+    category: other
+    url: https://endoflife.date/
+    note: コミュニティデータ。公式ポリシーへのリンクを併記する
+  - id: osv
+    name: OSV
+    category: other
+    url: https://osv.dev/
+    note: 脆弱性は自前DBを持たず公開APIを参照する
