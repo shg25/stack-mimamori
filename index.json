@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "2026-12-15-jetpack-compose-performance-skill",
+      "title": "公式 jetpack-compose-performance スキル（AIエージェント向け）",
+      "source": "Android Developers Blog",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-16",
+      "category": "android",
+      "tags": [
+        "jetpack-compose",
+        "performance",
+        "ai-agent",
+        "skill"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "AIコーディングエージェントにComposeのパフォーマンス問題（backwards writeやcomposition中のアニメーション値読み取り等）を7領域で点検させる公式スキルが公開された。Android CLIから android skills add jetpack-compose-performance で追加できる。",
+      "why_it_matters": "エージェント前提の開発で、公式の最新知識をスキルとして渡す運用の実例。Compose画面のレビューをエージェントに任せる際の品質底上げに使える。"
+    },
+    {
       "id": "2026-12-15-aws-amplify-cognito-api-gateway",
       "title": "AWS Amplify / Cognito / API Gateway Lambda authorizer",
       "source": "AWS Mobile Blog",
@@ -21,6 +42,92 @@
       "breaking_change": false,
       "summary_ja": "Amplify、Cognito、API GatewayのLambda authorizerを組み合わせる構成の実例。Amplify Gen 3がエージェント型開発向けに再構築されたという注記がある。",
       "why_it_matters": "モバイルのバックエンドをAWSで組むときの認証とAPIの分け方を学ぶ材料になる。"
+    },
+    {
+      "id": "2026-12-14-xcode-27-3-ios-27-3-ga",
+      "title": "Xcode 27.3 / iOS 27.3 正式版リリース（12/15にiOS 27.4 betaも公開）",
+      "source": "Apple Developer Releases",
+      "url": "https://developer.apple.com/go/?id=xcode-27_3-sdk-rn",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-16",
+      "category": "ios",
+      "tags": [
+        "xcode",
+        "ios",
+        "stable-release",
+        "swift"
+      ],
+      "importance": "high",
+      "action_required": true,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "12/7のRCに続き、Xcode 27.3（27C47）とiOS 27.3（24C69）が12/14に正式版として公開された。翌12/15にはiOS 27.4 beta（24D5036h）も公開されている。",
+      "why_it_matters": "RCで確認していた環境を正式版へ切り替えるタイミング。提出用ビルドのXcodeバージョンと、27.4 betaでの先行確認の要否を判断する材料になる。"
+    },
+    {
+      "id": "2026-12-14-cognito-identity-sdk-js-v10",
+      "title": "Amazon Cognito Identity SDK for JavaScript v10",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-16",
+      "category": "aws",
+      "tags": [
+        "cognito",
+        "authentication",
+        "passkeys",
+        "mobile-backend",
+        "sdk"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "ブラウザ・サーバ・エッジで使えるCognito Identity SDK for JavaScriptのv10が公開された。パスキー、選択式認証、メールOTP、認証アプリMFA、マルチリージョンレプリカのフェイルオーバーに対応し、AWS SDKやAmplifyへの依存なしで使える。v6からの移行では既存セッションを引き継げる。",
+      "why_it_matters": "モバイルアプリのバックエンド認証をCognitoで組むとき、Amplify必須ではない選択肢が増えた。認証方式の設計や、Web側と認証を揃える場合の判断材料になる。"
+    },
+    {
+      "id": "2026-12-14-claude-code-breaking-changes",
+      "title": "Claude Code 2026-12-14更新 — 破壊的変更あり、/eval-builder追加",
+      "source": "Claude Code Changelog",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-16",
+      "category": "ai-agent",
+      "tags": [
+        "claude-code",
+        "breaking-change",
+        "permissions",
+        "code-review"
+      ],
+      "importance": "high",
+      "action_required": true,
+      "deadline": null,
+      "breaking_change": true,
+      "summary_ja": "CLAUDE_CONFIG_DIR設定時に~/.claudeの指示が読み込まれなくなる、TLS証明書の検証厳格化、Bash許可ルールがxargs経由のコマンドに効かなくなる等の破壊的変更が含まれる。あわせて過去PRで/code-reviewを試せる/eval-builder（beta）と、auto modeでブロックされた操作への許可プロンプトが追加された。",
+      "why_it_matters": "設定や許可ルールをカスタマイズしている場合、更新後に指示が読まれない・確認が増える等の影響が出うる。更新前に自分の設定が該当するか確認する価値がある。"
+    },
+    {
+      "id": "2026-12-09-android-studio-views-to-compose-gemini-removal",
+      "title": "Android Studio Rabbit 3 の Views→Compose 移行と Gemini 組み込みエージェント終了（12/17以降）",
+      "source": "Android Developers Blog",
+      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+      "published_at": "2026-12-09",
+      "collected_at": "2026-12-16",
+      "category": "android",
+      "tags": [
+        "android-studio",
+        "jetpack-compose",
+        "views-migration",
+        "ai-agent",
+        "deadline"
+      ],
+      "importance": "high",
+      "action_required": true,
+      "deadline": "2026-12-17",
+      "breaking_change": true,
+      "summary_ja": "Android Studio Rabbit 3で、選択したAIエージェントがXMLレイアウトをComposeへ移行し、移行前後のスクリーンショット比較まで行う機能が使えるようになった。あわせて、組み込みエージェントのModel Provider設定からGeminiが2026-12-17以降削除され、Antigravityエージェントへ移行する（ローカルモデルは継続可）。",
+      "why_it_matters": "Android StudioでGemini組み込みエージェントを使っている場合は12/17までに設定確認が必要。Views資産のCompose移行をエージェントに任せる際の計画・承認・検証の流れを学ぶ材料にもなる。"
     },
     {
       "id": "2026-12-07-xcode-27-3-rc",
@@ -70,15 +177,16 @@
       "category": "ios",
       "kind": "store-requirement",
       "current": null,
-      "latest_stable": null,
+      "latest_stable": "Xcode 27.3 / iOS 27.3",
       "deadlines": [],
       "eol": null,
       "deprecated": false,
       "evidence_urls": [
-        "https://developer.apple.com/news/upcoming-requirements/"
+        "https://developer.apple.com/news/upcoming-requirements/",
+        "https://developer.apple.com/news/releases/"
       ],
-      "last_verified_at": null,
-      "notes_ja": "テンプレート。公式の Upcoming Requirements で現在の必須SDK/Xcodeと期限を確認してから値を入れる。"
+      "last_verified_at": "2026-12-16",
+      "notes_ja": "Xcode 27.3（27C47）とiOS 27.3（24C69）が2026-12-14に正式版として公開され、2026-12-15にiOS 27.4 beta（24D5036h）が公開されたことをApple Developer Releasesで確認。提出必須SDK/Xcodeと期限（current）はUpcoming Requirementsで未確認のためnullのまま。"
     },
     {
       "id": "google-play",

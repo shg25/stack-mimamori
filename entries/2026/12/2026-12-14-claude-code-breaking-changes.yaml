@@ -1,0 +1,14 @@
+id: 2026-12-14-claude-code-breaking-changes
+title: Claude Code 2026-12-14更新 — 破壊的変更あり、/eval-builder追加
+source: Claude Code Changelog
+url: https://code.claude.com/docs/en/changelog
+published_at: '2026-12-14'
+collected_at: '2026-12-16'
+category: ai-agent
+tags: [claude-code, breaking-change, permissions, code-review]
+importance: high
+action_required: true
+deadline: null
+breaking_change: true
+summary_ja: CLAUDE_CONFIG_DIR設定時に~/.claudeの指示が読み込まれなくなる、TLS証明書の検証厳格化、Bash許可ルールがxargs経由のコマンドに効かなくなる等の破壊的変更が含まれる。あわせて過去PRで/code-reviewを試せる/eval-builder（beta）と、auto modeでブロックされた操作への許可プロンプトが追加された。
+why_it_matters: 設定や許可ルールをカスタマイズしている場合、更新後に指示が読まれない・確認が増える等の影響が出うる。更新前に自分の設定が該当するか確認する価値がある。

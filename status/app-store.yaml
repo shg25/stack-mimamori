@@ -3,11 +3,12 @@ name: App Store Connect リリース要件
 category: ios
 kind: store-requirement
 current: null
-latest_stable: null
+latest_stable: Xcode 27.3 / iOS 27.3
 deadlines: []
 eol: null
 deprecated: false
 evidence_urls:
   - https://developer.apple.com/news/upcoming-requirements/
-last_verified_at: null
-notes_ja: テンプレート。公式の Upcoming Requirements で現在の必須SDK/Xcodeと期限を確認してから値を入れる。
+  - https://developer.apple.com/news/releases/
+last_verified_at: '2026-12-16'
+notes_ja: Xcode 27.3（27C47）とiOS 27.3（24C69）が2026-12-14に正式版として公開され、2026-12-15にiOS 27.4 beta（24D5036h）が公開されたことをApple Developer Releasesで確認。提出必須SDK/Xcodeと期限（current）はUpcoming Requirementsで未確認のためnullのまま。

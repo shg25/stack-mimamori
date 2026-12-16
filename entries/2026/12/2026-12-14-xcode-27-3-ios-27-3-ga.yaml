@@ -1,0 +1,14 @@
+id: 2026-12-14-xcode-27-3-ios-27-3-ga
+title: Xcode 27.3 / iOS 27.3 正式版リリース（12/15にiOS 27.4 betaも公開）
+source: Apple Developer Releases
+url: https://developer.apple.com/go/?id=xcode-27_3-sdk-rn
+published_at: '2026-12-14'
+collected_at: '2026-12-16'
+category: ios
+tags: [xcode, ios, stable-release, swift]
+importance: high
+action_required: true
+deadline: null
+breaking_change: false
+summary_ja: 12/7のRCに続き、Xcode 27.3（27C47）とiOS 27.3（24C69）が12/14に正式版として公開された。翌12/15にはiOS 27.4 beta（24D5036h）も公開されている。
+why_it_matters: RCで確認していた環境を正式版へ切り替えるタイミング。提出用ビルドのXcodeバージョンと、27.4 betaでの先行確認の要否を判断する材料になる。

@@ -1,0 +1,14 @@
+id: 2026-12-14-cognito-identity-sdk-js-v10
+title: Amazon Cognito Identity SDK for JavaScript v10
+source: AWS What's New
+url: https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/
+published_at: '2026-12-14'
+collected_at: '2026-12-16'
+category: aws
+tags: [cognito, authentication, passkeys, mobile-backend, sdk]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: ブラウザ・サーバ・エッジで使えるCognito Identity SDK for JavaScriptのv10が公開された。パスキー、選択式認証、メールOTP、認証アプリMFA、マルチリージョンレプリカのフェイルオーバーに対応し、AWS SDKやAmplifyへの依存なしで使える。v6からの移行では既存セッションを引き継げる。
+why_it_matters: モバイルアプリのバックエンド認証をCognitoで組むとき、Amplify必須ではない選択肢が増えた。認証方式の設計や、Web側と認証を揃える場合の判断材料になる。

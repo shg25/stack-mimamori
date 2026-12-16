@@ -1,0 +1,14 @@
+id: 2026-12-15-jetpack-compose-performance-skill
+title: 公式 jetpack-compose-performance スキル（AIエージェント向け）
+source: Android Developers Blog
+url: https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent
+published_at: '2026-12-15'
+collected_at: '2026-12-16'
+category: android
+tags: [jetpack-compose, performance, ai-agent, skill]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: AIコーディングエージェントにComposeのパフォーマンス問題（backwards writeやcomposition中のアニメーション値読み取り等）を7領域で点検させる公式スキルが公開された。Android CLIから android skills add jetpack-compose-performance で追加できる。
+why_it_matters: エージェント前提の開発で、公式の最新知識をスキルとして渡す運用の実例。Compose画面のレビューをエージェントに任せる際の品質底上げに使える。

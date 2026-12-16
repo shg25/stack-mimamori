@@ -1,0 +1,14 @@
+id: 2026-12-09-android-studio-views-to-compose-gemini-removal
+title: Android Studio Rabbit 3 の Views→Compose 移行と Gemini 組み込みエージェント終了（12/17以降）
+source: Android Developers Blog
+url: https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose
+published_at: '2026-12-09'
+collected_at: '2026-12-16'
+category: android
+tags: [android-studio, jetpack-compose, views-migration, ai-agent, deadline]
+importance: high
+action_required: true
+deadline: '2026-12-17'
+breaking_change: true
+summary_ja: Android Studio Rabbit 3で、選択したAIエージェントがXMLレイアウトをComposeへ移行し、移行前後のスクリーンショット比較まで行う機能が使えるようになった。あわせて、組み込みエージェントのModel Provider設定からGeminiが2026-12-17以降削除され、Antigravityエージェントへ移行する（ローカルモデルは継続可）。
+why_it_matters: Android StudioでGemini組み込みエージェントを使っている場合は12/17までに設定確認が必要。Views資産のCompose移行をエージェントに任せる際の計画・承認・検証の流れを学ぶ材料にもなる。
