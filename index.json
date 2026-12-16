@@ -176,7 +176,7 @@
       "name": "App Store Connect リリース要件",
       "category": "ios",
       "kind": "store-requirement",
-      "current": null,
+      "current": "Xcode 26以降 / iOS 26系SDKでビルド必須（2026-04-28以降）。iOS/iPadOSアプリのdeployment targetはiOS 13以降（2026-09-09以降）",
       "latest_stable": "Xcode 27.3 / iOS 27.3",
       "deadlines": [],
       "eol": null,
@@ -186,14 +186,14 @@
         "https://developer.apple.com/news/releases/"
       ],
       "last_verified_at": "2026-12-16",
-      "notes_ja": "Xcode 27.3（27C47）とiOS 27.3（24C69）が2026-12-14に正式版として公開され、2026-12-15にiOS 27.4 beta（24D5036h）が公開されたことをApple Developer Releasesで確認。提出必須SDK/Xcodeと期限（current）はUpcoming Requirementsで未確認のためnullのまま。"
+      "notes_ja": "Apple Developer Upcoming Requirementsで、2026-04-28以降App Store ConnectへアップロードするアプリはXcode 26以降とiOS 26系SDKでのビルドが必須であること、2026-09-09以降iOS/iPadOSアプリはiOS 13以降をtargetにする必要があることを確認。Xcode 27.3（27C47）とiOS 27.3（24C69）は2026-12-14に正式版公開、iOS 27.4 beta（24D5036h）は2026-12-15公開。"
     },
     {
       "id": "google-play",
       "name": "Google Play target API 要件",
       "category": "android",
       "kind": "store-requirement",
-      "current": null,
+      "current": "新規アプリ・更新はAndroid 16（API 36）以上が必須（2026-08-31以降。Wear OS/Android Automotive OSはAPI 35以上、Android TV/Android XRはAPI 34以上）。既存アプリが新規ユーザーへ配信され続けるにはAndroid 15（API 35）以上",
       "latest_stable": null,
       "deadlines": [],
       "eol": null,
@@ -201,8 +201,8 @@
       "evidence_urls": [
         "https://developer.android.com/google/play/requirements/target-sdk"
       ],
-      "last_verified_at": null,
-      "notes_ja": "テンプレート。公式ページで現在の必須target APIと期限を確認してから値を入れる。"
+      "last_verified_at": "2026-12-16",
+      "notes_ja": "Android Developers公式ページで確認。2026-08-31以降、新規アプリと更新はAndroid 16（API 36）以上をtargetにしないとGoogle Playへ提出できない（Wear OSとAndroid Automotive OSはAndroid 15/API 35以上、Android TVとAndroid XRはAndroid 14/API 34以上）。既存アプリはAndroid 15（API 35）以上をtargetにしないと、より新しいAndroid OSの新規ユーザーへ配信されない。延長申請の期限2026-11-01は経過済み。latest_stable（Android最新安定版）はこのページでは未確認のためnull。"
     }
   ]
 }
