@@ -1,0 +1,14 @@
+id: 2026-12-15-github-agent-merge-review-fixes
+title: GitHub Agent Merge — レビュー指摘とcode scanningアラートも自動修正対象に
+source: GitHub Changelog
+url: https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/
+published_at: '2026-12-15'
+collected_at: '2026-12-17'
+category: ai-agent
+tags: [github, copilot, agent-merge, pull-request]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: CopilotのAgent Merge（クラウド版）が、Actionsの失敗とマージコンフリクトに加え、人とCopilotのレビュー指摘、GitHub Advanced Securityのcode scanningアラートも自動で修正しにいくようになった。pull request policiesでリポジトリ/組織単位に自動有効化も可能。有料Copilotプラン向けで、利用料はPR作成者に課金される。
+why_it_matters: PRの「マージまでの手戻り」をエージェントが常時見張る開発フローの実例。CI/CDやレビュー運用を設計する際の選択肢として知っておく価値がある。

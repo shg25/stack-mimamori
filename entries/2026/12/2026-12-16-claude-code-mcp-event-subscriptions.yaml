@@ -1,0 +1,14 @@
+id: 2026-12-16-claude-code-mcp-event-subscriptions
+title: Claude Code v2.1.349 — MCPサーバのイベント購読（opt-in beta）
+source: Claude Code Releases (GitHub)
+url: https://github.com/anthropics/claude-code/releases/tag/v2.1.349
+published_at: '2026-12-16'
+collected_at: '2026-12-17'
+category: ai-agent
+tags: [claude-code, mcp, beta]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: Claude Code v2.1.349で、MCPサーバが発行するイベントを購読できるようになった（Pro/Max/Ultra向けopt-in beta）。あわせてClaude APIドキュメントを検索する組み込みプラグインClaude Platformと、ツール実行中に認証が必要になった際のサインインプロンプトが追加された。
+why_it_matters: ビルド完了などの外部イベントをきっかけにエージェントが動く、イベント駆動の開発フローの入口になる。Stack MimamoriのようなMCPサーバ側の設計にも関係する。

@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "id": "2026-12-16-iam-identity-center-multiple-idps",
+      "title": "IAM Identity Center — 外部IdPを最大3つまで接続可能に",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-17",
+      "category": "aws",
+      "tags": [
+        "iam",
+        "identity-center",
+        "idp",
+        "saml",
+        "scim"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "AWS IAM Identity Centerの1インスタンスに、OktaやMicrosoft Entra IDなどのSAML 2.0外部IdPを最大3つまで接続できるようになった。従来は1つまでで、複数IdPがある組織は統合やブローカー、インスタンス分割が必要だった。SCIMプロビジョニングを使う構成で追加料金なし。",
+      "why_it_matters": "AWSアカウントへの人のログイン（ワークフォース認証）と、アプリ利用者の認証（Cognito等）は別物という整理を学ぶ材料。組織のAWSアクセス管理の基本形に関わる。"
+    },
+    {
+      "id": "2026-12-16-claude-code-mcp-event-subscriptions",
+      "title": "Claude Code v2.1.349 — MCPサーバのイベント購読（opt-in beta）",
+      "source": "Claude Code Releases (GitHub)",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-17",
+      "category": "ai-agent",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "beta"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "Claude Code v2.1.349で、MCPサーバが発行するイベントを購読できるようになった（Pro/Max/Ultra向けopt-in beta）。あわせてClaude APIドキュメントを検索する組み込みプラグインClaude Platformと、ツール実行中に認証が必要になった際のサインインプロンプトが追加された。",
+      "why_it_matters": "ビルド完了などの外部イベントをきっかけにエージェントが動く、イベント駆動の開発フローの入口になる。Stack MimamoriのようなMCPサーバ側の設計にも関係する。"
+    },
+    {
       "id": "2026-12-15-jetpack-compose-performance-skill",
       "title": "公式 jetpack-compose-performance スキル（AIエージェント向け）",
       "source": "Android Developers Blog",
@@ -20,6 +62,49 @@
       "breaking_change": false,
       "summary_ja": "AIコーディングエージェントにComposeのパフォーマンス問題（backwards writeやcomposition中のアニメーション値読み取り等）を7領域で点検させる公式スキルが公開された。Android CLIから android skills add jetpack-compose-performance で追加できる。",
       "why_it_matters": "エージェント前提の開発で、公式の最新知識をスキルとして渡す運用の実例。Compose画面のレビューをエージェントに任せる際の品質底上げに使える。"
+    },
+    {
+      "id": "2026-12-15-ios-27-4-beta-tls-aia",
+      "title": "iOS 27.4 beta — TLS証明書の中間証明書をAIAから自動取得しなくなる",
+      "source": "Apple Developer News / iOS & iPadOS 27.4 Beta Release Notes",
+      "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-17",
+      "category": "ios",
+      "tags": [
+        "ios",
+        "tls",
+        "certificate",
+        "breaking-change",
+        "beta"
+      ],
+      "importance": "high",
+      "action_required": true,
+      "deadline": null,
+      "breaking_change": true,
+      "summary_ja": "iOS/iPadOS 27.4 beta（24D5036h）では、TLSハンドシェイク時に不足した中間証明書をAIA caIssuers URLから自動取得しなくなる。サーバが完全な中間証明書チェーンを送っていないと接続が失敗する（ルート証明書の省略は可）。",
+      "why_it_matters": "アプリ側のコード変更ではなく、APIサーバやロードバランサ側の証明書チェーン設定が不完全だと27.4正式版以降に突然つながらなくなる。AWS側（ALB/CloudFront/API Gateway等）の証明書設定確認にも直結する。"
+    },
+    {
+      "id": "2026-12-15-github-agent-merge-review-fixes",
+      "title": "GitHub Agent Merge — レビュー指摘とcode scanningアラートも自動修正対象に",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-17",
+      "category": "ai-agent",
+      "tags": [
+        "github",
+        "copilot",
+        "agent-merge",
+        "pull-request"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "CopilotのAgent Merge（クラウド版）が、Actionsの失敗とマージコンフリクトに加え、人とCopilotのレビュー指摘、GitHub Advanced Securityのcode scanningアラートも自動で修正しにいくようになった。pull request policiesでリポジトリ/組織単位に自動有効化も可能。有料Copilotプラン向けで、利用料はPR作成者に課金される。",
+      "why_it_matters": "PRの「マージまでの手戻り」をエージェントが常時見張る開発フローの実例。CI/CDやレビュー運用を設計する際の選択肢として知っておく価値がある。"
     },
     {
       "id": "2026-12-15-aws-amplify-cognito-api-gateway",
@@ -63,6 +148,27 @@
       "breaking_change": false,
       "summary_ja": "12/7のRCに続き、Xcode 27.3（27C47）とiOS 27.3（24C69）が12/14に正式版として公開された。翌12/15にはiOS 27.4 beta（24D5036h）も公開されている。",
       "why_it_matters": "RCで確認していた環境を正式版へ切り替えるタイミング。提出用ビルドのXcodeバージョンと、27.4 betaでの先行確認の要否を判断する材料になる。"
+    },
+    {
+      "id": "2026-12-14-dynamodb-mrsc-convert",
+      "title": "DynamoDB — データ入り単一リージョンテーブルをMRSCグローバルテーブルへ変換可能に",
+      "source": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-17",
+      "category": "aws",
+      "tags": [
+        "dynamodb",
+        "global-tables",
+        "mrsc",
+        "multi-region"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "データの入った既存の単一リージョンDynamoDBテーブルを、読み書きを止めずにマルチリージョン強整合性（MRSC）グローバルテーブルへ変換できるようになった。完了後はリージョン間でも強整合性読み取りができ、確認済み書き込みのRPOはゼロ。変換開始時点からMRSCの高いレイテンシ特性になる点に注意。東京・大阪を含む15リージョンで利用可能。",
+      "why_it_matters": "モバイルアプリのバックエンドでDynamoDBを使う場合の可用性と整合性のトレードオフを学ぶ材料。移行パイプラインなしで後から強整合性に寄せられるようになった。"
     },
     {
       "id": "2026-12-14-cognito-identity-sdk-js-v10",
@@ -194,15 +300,17 @@
       "category": "android",
       "kind": "store-requirement",
       "current": "新規アプリ・更新はAndroid 16（API 36）以上が必須（2026-08-31以降。Wear OS/Android Automotive OSはAPI 35以上、Android TV/Android XRはAPI 34以上）。既存アプリが新規ユーザーへ配信され続けるにはAndroid 15（API 35）以上",
-      "latest_stable": null,
+      "latest_stable": "Android 17 QPR2（SDK 37.2）",
       "deadlines": [],
       "eol": null,
       "deprecated": false,
       "evidence_urls": [
-        "https://developer.android.com/google/play/requirements/target-sdk"
+        "https://developer.android.com/google/play/requirements/target-sdk",
+        "https://developer.android.com/topic/generic-system-image/releases",
+        "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp"
       ],
       "last_verified_at": "2026-12-16",
-      "notes_ja": "Android Developers公式ページで確認。2026-08-31以降、新規アプリと更新はAndroid 16（API 36）以上をtargetにしないとGoogle Playへ提出できない（Wear OSとAndroid Automotive OSはAndroid 15/API 35以上、Android TVとAndroid XRはAndroid 14/API 34以上）。既存アプリはAndroid 15（API 35）以上をtargetにしないと、より新しいAndroid OSの新規ユーザーへ配信されない。延長申請の期限2026-11-01は経過済み。latest_stable（Android最新安定版）はこのページでは未確認のためnull。"
+      "notes_ja": "Android Developers公式ページで確認。2026-08-31以降、新規アプリと更新はAndroid 16（API 36）以上をtargetにしないとGoogle Playへ提出できない（Wear OSとAndroid Automotive OSはAndroid 15/API 35以上、Android TVとAndroid XRはAndroid 14/API 34以上）。既存アプリはAndroid 15（API 35）以上をtargetにしないと、より新しいAndroid OSの新規ユーザーへ配信されない。延長申請の期限2026-11-01は経過済み。Android最新安定版は、公式GSIリリースページでAndroid 17 QPR2がstable releaseとされ（2026-12-08、build CP4A.261205.010）、公式ブログでSDK 37.2であることを確認。Google Playの提出要件（API 36以上）とは別に、最新安定版はAndroid 17 QPR2（SDK 37.2）。"
     }
   ]
 }

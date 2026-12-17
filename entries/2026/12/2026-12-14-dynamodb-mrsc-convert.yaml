@@ -1,0 +1,14 @@
+id: 2026-12-14-dynamodb-mrsc-convert
+title: DynamoDB — データ入り単一リージョンテーブルをMRSCグローバルテーブルへ変換可能に
+source: AWS What's New
+url: https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/
+published_at: '2026-12-14'
+collected_at: '2026-12-17'
+category: aws
+tags: [dynamodb, global-tables, mrsc, multi-region]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: データの入った既存の単一リージョンDynamoDBテーブルを、読み書きを止めずにマルチリージョン強整合性（MRSC）グローバルテーブルへ変換できるようになった。完了後はリージョン間でも強整合性読み取りができ、確認済み書き込みのRPOはゼロ。変換開始時点からMRSCの高いレイテンシ特性になる点に注意。東京・大阪を含む15リージョンで利用可能。
+why_it_matters: モバイルアプリのバックエンドでDynamoDBを使う場合の可用性と整合性のトレードオフを学ぶ材料。移行パイプラインなしで後から強整合性に寄せられるようになった。

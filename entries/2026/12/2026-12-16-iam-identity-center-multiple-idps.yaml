@@ -1,0 +1,14 @@
+id: 2026-12-16-iam-identity-center-multiple-idps
+title: IAM Identity Center — 外部IdPを最大3つまで接続可能に
+source: AWS What's New
+url: https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/
+published_at: '2026-12-16'
+collected_at: '2026-12-17'
+category: aws
+tags: [iam, identity-center, idp, saml, scim]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: AWS IAM Identity Centerの1インスタンスに、OktaやMicrosoft Entra IDなどのSAML 2.0外部IdPを最大3つまで接続できるようになった。従来は1つまでで、複数IdPがある組織は統合やブローカー、インスタンス分割が必要だった。SCIMプロビジョニングを使う構成で追加料金なし。
+why_it_matters: AWSアカウントへの人のログイン（ワークフォース認証）と、アプリ利用者の認証（Cognito等）は別物という整理を学ぶ材料。組織のAWSアクセス管理の基本形に関わる。

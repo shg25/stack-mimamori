@@ -1,0 +1,14 @@
+id: 2026-12-15-ios-27-4-beta-tls-aia
+title: iOS 27.4 beta — TLS証明書の中間証明書をAIAから自動取得しなくなる
+source: Apple Developer News / iOS & iPadOS 27.4 Beta Release Notes
+url: https://developer.apple.com/news/get-ready-with-latest-beta-27-4
+published_at: '2026-12-15'
+collected_at: '2026-12-17'
+category: ios
+tags: [ios, tls, certificate, breaking-change, beta]
+importance: high
+action_required: true
+deadline: null
+breaking_change: true
+summary_ja: iOS/iPadOS 27.4 beta（24D5036h）では、TLSハンドシェイク時に不足した中間証明書をAIA caIssuers URLから自動取得しなくなる。サーバが完全な中間証明書チェーンを送っていないと接続が失敗する（ルート証明書の省略は可）。
+why_it_matters: アプリ側のコード変更ではなく、APIサーバやロードバランサ側の証明書チェーン設定が不完全だと27.4正式版以降に突然つながらなくなる。AWS側（ALB/CloudFront/API Gateway等）の証明書設定確認にも直結する。
