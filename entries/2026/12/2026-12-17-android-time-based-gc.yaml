@@ -1,0 +1,14 @@
+id: 2026-12-17-android-time-based-gc
+title: Android ARTのGCトリガーが時間ベースへ（Android 18で既定化予定）
+source: Android Developers Blog
+url: https://developer.android.com/blog/posts/time-based-garbage-collection-triggering
+published_at: '2026-12-17'
+collected_at: '2026-12-18'
+category: android
+tags: [android, art, gc, performance, memory]
+importance: high
+action_required: true
+deadline: null
+breaking_change: false
+summary_ja: ARTのガベージコレクション起動方式が、ヒープ利用率ベースの複雑なチューニングから、前回GCからの経過時間を考慮する時間ベース方式へ移行する。Android 18以降の端末で既定有効化が予定され、target SDKによらず全アプリに一律適用される。Android 17のPixel実機では既に有効で検証可能。
+why_it_matters: 明示的なSystem.gc()呼び出しやRuntime.totalMemory()/freeMemory()でGC挙動を予測するコードは前提が崩れる。メモリ計測やパフォーマンス確認の見方を早めに切り替える材料になる。急ぎの対応は不要だが、該当コードの棚卸しはしておきたい。

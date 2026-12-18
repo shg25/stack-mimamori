@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "id": "2026-12-17-swift-mcp-sdk-1-0",
+      "title": "Swift公式MCP SDK 1.0リリース（Tier 1）",
+      "source": "Swift.org Blog",
+      "url": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-18",
+      "category": "ai-agent",
+      "tags": [
+        "swift",
+        "mcp",
+        "sdk",
+        "stable-release"
+      ],
+      "importance": "high",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "MCP公式のSwift SDKが1.0に到達し、APIが安定化して最新のMCP仕様に対応した。MCPプロジェクトのTier 1（新仕様への当日対応、issueトリアージ2営業日以内、重大バグ7日以内）となり、公式適合性スイートでクライアント・サーバとも100%。Swift 6.2.3以降が必要で、AppleプラットフォームとLinuxで動作し、Foundation Modelsとの連携も備える。",
+      "why_it_matters": "SwiftでMCPサーバ/クライアントを書く選択肢が正式に安定した。Stack MimamoriのようなMCPサーバの実装言語を検討する際の比較材料になり、iOSアプリ側にMCPクライアントを組み込む道も開ける。"
+    },
+    {
+      "id": "2026-12-17-aws-lambda-layer-abac",
+      "title": "Lambdaレイヤーがタグ付け可能なリソース化（ABAC対応）",
+      "source": "AWS What's New / AWS Lambda Developer Guide",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-18",
+      "category": "aws",
+      "tags": [
+        "aws",
+        "lambda",
+        "iam",
+        "abac",
+        "tags"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "Lambdaレイヤーが、レイヤーバージョンの親となるAWSリソースとして作成・タグ付けできるようになった。タグ条件付きIAMポリシー（ABAC）でレイヤーと全バージョンのアクセスをまとめて制御でき、共有や削除も一括操作できる。既存のレイヤーバージョンと公開フローはそのまま動き、タグベース制御を使う場合は先にレイヤーを作成する。",
+      "why_it_matters": "IAMのABAC（タグによる属性ベース制御）がLambdaの共有ライブラリ管理にも及んだ好例。モバイルバックエンドで共通コードをレイヤー化する際の権限設計の参考になる。既存構成への影響はないため様子見でよい。"
+    },
+    {
+      "id": "2026-12-17-android-time-based-gc",
+      "title": "Android ARTのGCトリガーが時間ベースへ（Android 18で既定化予定）",
+      "source": "Android Developers Blog",
+      "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-18",
+      "category": "android",
+      "tags": [
+        "android",
+        "art",
+        "gc",
+        "performance",
+        "memory"
+      ],
+      "importance": "high",
+      "action_required": true,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "ARTのガベージコレクション起動方式が、ヒープ利用率ベースの複雑なチューニングから、前回GCからの経過時間を考慮する時間ベース方式へ移行する。Android 18以降の端末で既定有効化が予定され、target SDKによらず全アプリに一律適用される。Android 17のPixel実機では既に有効で検証可能。",
+      "why_it_matters": "明示的なSystem.gc()呼び出しやRuntime.totalMemory()/freeMemory()でGC挙動を予測するコードは前提が崩れる。メモリ計測やパフォーマンス確認の見方を早めに切り替える材料になる。急ぎの対応は不要だが、該当コードの棚卸しはしておきたい。"
+    },
+    {
       "id": "2026-12-16-iam-identity-center-multiple-idps",
       "title": "IAM Identity Center — 外部IdPを最大3つまで接続可能に",
       "source": "AWS What's New",
@@ -21,6 +86,27 @@
       "breaking_change": false,
       "summary_ja": "AWS IAM Identity Centerの1インスタンスに、OktaやMicrosoft Entra IDなどのSAML 2.0外部IdPを最大3つまで接続できるようになった。従来は1つまでで、複数IdPがある組織は統合やブローカー、インスタンス分割が必要だった。SCIMプロビジョニングを使う構成で追加料金なし。",
       "why_it_matters": "AWSアカウントへの人のログイン（ワークフォース認証）と、アプリ利用者の認証（Cognito等）は別物という整理を学ぶ材料。組織のAWSアクセス管理の基本形に関わる。"
+    },
+    {
+      "id": "2026-12-16-github-copilot-xcode-ga",
+      "title": "GitHub CopilotがXcode内蔵コーディングアシスタントでGA",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-18",
+      "category": "ai-agent",
+      "tags": [
+        "github-copilot",
+        "xcode",
+        "ios",
+        "coding-agent"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "Xcode 27.3の内蔵コーディングアシスタントでGitHub Copilotが正式版（GA）となり、beta版Xcodeなしで使えるようになった。コード記述、コードベース探索、複数ファイルにまたがる変更といったエージェント的コーディングに対応し、全Copilotプランが対象。設定はXcode > Settings > Intelligenceから。従来のCopilot for Xcode拡張も別選択肢として残る。",
+      "why_it_matters": "iOS開発のIDE内エージェント選択肢が正式版で揃った。Claude Codeなど外部エージェントとの使い分けや、会社ルール下での利用可否を考える材料になる。"
     },
     {
       "id": "2026-12-16-claude-code-mcp-event-subscriptions",
@@ -127,6 +213,28 @@
       "breaking_change": false,
       "summary_ja": "Amplify、Cognito、API GatewayのLambda authorizerを組み合わせる構成の実例。Amplify Gen 3がエージェント型開発向けに再構築されたという注記がある。",
       "why_it_matters": "モバイルのバックエンドをAWSで組むときの認証とAPIの分け方を学ぶ材料になる。"
+    },
+    {
+      "id": "2026-12-15-androidx-biometric-1-4-0",
+      "title": "AndroidX Biometric 1.4.0とBiometric Compose 1.4.0",
+      "source": "Android Developers Blog",
+      "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-18",
+      "category": "android",
+      "tags": [
+        "android",
+        "androidx",
+        "biometric",
+        "jetpack-compose",
+        "authentication"
+      ],
+      "importance": "medium",
+      "action_required": false,
+      "deadline": null,
+      "breaking_change": false,
+      "summary_ja": "AndroidX Biometric 1.4.0が刷新され、Jetpack Compose専用のBiometric Compose 1.4.0が新登場した。composableやComponentActivityから直接認証を起動でき、FragmentActivityラッパーが不要に。結果はSuccess/Error/CustomFallbackSelectedの単一コールバックに整理され、弱い生体認証と暗号鍵の組み合わせなど不正な構成をコンパイル時に防げる。既存のBiometricPrompt実装とは併用でき、段階移行が可能。",
+      "why_it_matters": "パスキーや決済など高信頼認証の入口をCompose前提で書けるようになる。Cognito側のパスキー対応と合わせて、モバイル認証フローの設計材料になる。様子見でよく、画面単位で試せる。"
     },
     {
       "id": "2026-12-14-xcode-27-3-ios-27-3-ga",

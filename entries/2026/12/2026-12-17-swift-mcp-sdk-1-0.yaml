@@ -1,0 +1,14 @@
+id: 2026-12-17-swift-mcp-sdk-1-0
+title: Swift公式MCP SDK 1.0リリース（Tier 1）
+source: Swift.org Blog
+url: https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/
+published_at: '2026-12-17'
+collected_at: '2026-12-18'
+category: ai-agent
+tags: [swift, mcp, sdk, stable-release]
+importance: high
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: MCP公式のSwift SDKが1.0に到達し、APIが安定化して最新のMCP仕様に対応した。MCPプロジェクトのTier 1（新仕様への当日対応、issueトリアージ2営業日以内、重大バグ7日以内）となり、公式適合性スイートでクライアント・サーバとも100%。Swift 6.2.3以降が必要で、AppleプラットフォームとLinuxで動作し、Foundation Modelsとの連携も備える。
+why_it_matters: SwiftでMCPサーバ/クライアントを書く選択肢が正式に安定した。Stack MimamoriのようなMCPサーバの実装言語を検討する際の比較材料になり、iOSアプリ側にMCPクライアントを組み込む道も開ける。

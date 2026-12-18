@@ -1,0 +1,14 @@
+id: 2026-12-15-androidx-biometric-1-4-0
+title: AndroidX Biometric 1.4.0とBiometric Compose 1.4.0
+source: Android Developers Blog
+url: https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android
+published_at: '2026-12-15'
+collected_at: '2026-12-18'
+category: android
+tags: [android, androidx, biometric, jetpack-compose, authentication]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: AndroidX Biometric 1.4.0が刷新され、Jetpack Compose専用のBiometric Compose 1.4.0が新登場した。composableやComponentActivityから直接認証を起動でき、FragmentActivityラッパーが不要に。結果はSuccess/Error/CustomFallbackSelectedの単一コールバックに整理され、弱い生体認証と暗号鍵の組み合わせなど不正な構成をコンパイル時に防げる。既存のBiometricPrompt実装とは併用でき、段階移行が可能。
+why_it_matters: パスキーや決済など高信頼認証の入口をCompose前提で書けるようになる。Cognito側のパスキー対応と合わせて、モバイル認証フローの設計材料になる。様子見でよく、画面単位で試せる。

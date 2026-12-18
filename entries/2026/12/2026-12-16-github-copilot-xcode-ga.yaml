@@ -1,0 +1,14 @@
+id: 2026-12-16-github-copilot-xcode-ga
+title: GitHub CopilotがXcode内蔵コーディングアシスタントでGA
+source: GitHub Changelog
+url: https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/
+published_at: '2026-12-16'
+collected_at: '2026-12-18'
+category: ai-agent
+tags: [github-copilot, xcode, ios, coding-agent]
+importance: medium
+action_required: false
+deadline: null
+breaking_change: false
+summary_ja: Xcode 27.3の内蔵コーディングアシスタントでGitHub Copilotが正式版（GA）となり、beta版Xcodeなしで使えるようになった。コード記述、コードベース探索、複数ファイルにまたがる変更といったエージェント的コーディングに対応し、全Copilotプランが対象。設定はXcode > Settings > Intelligenceから。従来のCopilot for Xcode拡張も別選択肢として残る。
+why_it_matters: iOS開発のIDE内エージェント選択肢が正式版で揃った。Claude Codeなど外部エージェントとの使い分けや、会社ルール下での利用可否を考える材料になる。
